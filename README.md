@@ -4,6 +4,10 @@
 
 🔗 **在线打开：<https://yyds25273.github.io/health-plan/>**
 
+![预览](screenshot.png)
+
+📱 手机扫码：<img src="qrcode.png" width="160" alt="二维码">
+
 ## 里面有什么
 
 - **00–02 总纲 / 个人基准 / 一天的节奏** —— 三句话（睡够、少坐、心稳）、BMI 计算、作息时间表
